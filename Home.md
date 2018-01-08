@@ -3,6 +3,7 @@
 ## What are the required components to loop with your Combo insulin pump?
 
 ![Combo Looping Overview](https://github.com/T-o-b-i-a-s/ComboLooping/raw/master/resources/ComboLooping.png)
+[View large version of picture](https://github.com/T-o-b-i-a-s/ComboLooping/raw/master/resources/ComboLooping.png)
 
 ### Smartphone capabale to connect with your pump
 * Due to a bug in the broadcom bluetooth stack used since Android 4.2, regular Android phones cannot establish a bluetooth binding with the Accu Check Combo Pump.
