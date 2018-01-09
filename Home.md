@@ -10,8 +10,9 @@
 * **Android 4.1 and older** use a different bluetooth stack and therefore can connect to the pump.
 * **LineageOS 14.1+** with patch https://osdn.net/projects/android-x86/scm/git/system-bt/commits/0ebf465dd13963f9d3c34b3cef7f7a8dd830248d has a fixed bluetooth stack and can also establish a connection
 * Here is a list of phones that are known to work: https://github.com/monkey-r/ruffy/wiki/Phones-known-to-work-with-ruffy
-* The patch is also included in the **offical Android 8.1+**, which is available e.g. for Nexus 5x, 6p and Pixel phones. Nexus 5x already has Android 8.1 installed when purchased and works out-of-the-box.
+* The patch is also included in the **offical Android 8.1+**, which is available e.g. for Nexus 5x, 6p and Pixel phones. Nexus 5x has been tested to work with Android 8.1 out-of-the-box. So hopefully the pairing problem will fade away with more phones with Android 8.1+ being available in the future.
 * Once you have successfully established a connection to your pump from a compatible smart phone, read this tricky explanation on how to re-use the connection parameters with a non-compatible phone: https://github.com/gregorybel/combo-pairing/ 
+* The phone must be rooted to give apps full access to the bluetooth stack
 
 ### Continuous Glucose Monitoring (CGM) system
 To start looping, you need a reliable source providing blood glucose levels. Here are typical options, while many more exist:
