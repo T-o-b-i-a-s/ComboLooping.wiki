@@ -10,7 +10,7 @@
 * **Android 4.1 and older** use a different bluetooth stack and therefore can connect to the pump.
 * **LineageOS 14.1+** with patch https://osdn.net/projects/android-x86/scm/git/system-bt/commits/0ebf465dd13963f9d3c34b3cef7f7a8dd830248d has a fixed bluetooth stack and can also establish a connection
 * Here is a list of phones that are known to work: https://github.com/monkey-r/ruffy/wiki/Phones-known-to-work-with-ruffy
-* The patch is also included in the **offical Android 8.1+**, which is available e.g. for Nexus 5x, 6p and Pixel phones
+* The patch is also included in the **offical Android 8.1+**, which is available e.g. for Nexus 5x, 6p and Pixel phones. Nexus 5x already has Android 8.1 installed when purchased and works out-of-the-box.
 * Once you have successfully established a connection to your pump from a compatible smart phone, read this tricky explanation on how to re-use the connection parameters with a non-compatible phone: https://github.com/gregorybel/combo-pairing/ 
 
 ### Continuous Glucose Monitoring (CGM) system
@@ -27,7 +27,7 @@ To start looping, you need a reliable source providing blood glucose levels. Her
 * **Glimp** (https://play.google.com/store/apps/details?id=it.ct.glicemia) for manual scans of your Freestyle Libre without any additional hardware
 
 ### Nightscout installation
-**Nightscout** (https://github.com/nightscout/cgm-remote-monitor) is a great web application to collect all your dabates data and make it available to other software modules or third party users (e.g. your family or doctor). As far as I know, Nightscout is not required to get your loop up and running, but is a nice tool to do long-term analysis of your data and share it with other people.
+**Nightscout** (https://github.com/nightscout/cgm-remote-monitor) is a great web application to collect all your diabetes data and make it available to other software modules or third party users (e.g. your family or doctor). As far as I know, Nightscout is not required to get your loop up and running, but is a nice tool to do long-term analysis of your data and share it with other people.
 If you do not have your own server to host Nightscout, you can read http://www.nightscout.info/wiki/welcome for further descriptions on how to set up Nightscout on cloud services such as Microsoft Azure or Heroku.
 
 ### Optional: Configuration software to fine-tune your pump's settings
