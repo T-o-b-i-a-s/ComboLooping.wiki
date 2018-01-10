@@ -31,6 +31,8 @@ To start looping, you need a reliable source providing blood glucose levels. Her
 **Nightscout** (https://github.com/nightscout/cgm-remote-monitor) is a great web application to collect all your diabetes data and make it available to other software modules or third party users (e.g. your family or doctor). As far as I know, Nightscout is not required to get your loop up and running, but is a nice tool to do long-term analysis of your data and share it with other people.
 If you do not have your own server to host Nightscout, you can read http://www.nightscout.info/wiki/welcome for further descriptions on how to set up Nightscout on cloud services such as Microsoft Azure or Heroku.
 
+Martin from https://zehn.be has created a very nice service to set up and host a NightScout installation at http://ns.10be.de/de/index.html for people with limited technical knowlegde.
+
 ### Optional: Configuration software to fine-tune your pump's settings
 The default setting of the Accu Chek Combo pump is to only allow temporary basal rates up to 200% and sound and alarm at the end of each temporary basal rate. Thiese two parameters are not well suited for your pump being controlled by AndroidAPS and ruffy to constantly set temporary basal rates to keep your blood glucose level in good shape. 
 
