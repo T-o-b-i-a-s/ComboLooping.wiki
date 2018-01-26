@@ -7,16 +7,16 @@
 
 ### Smartphone capable to connect with your pump
 * Due to a bug in the Broadcom Bluetooth stack used since Android 4.2, regular Android phones cannot establish a Bluetooth binding with the Accu Check Combo Pump.
-* **Android 4.1 and older** use a different Bluetooth stack and therefore can connect to the pump.
-* **LineageOS 14.1+** with patch https://osdn.net/projects/android-x86/scm/git/system-bt/commits/0ebf465dd13963f9d3c34b3cef7f7a8dd830248d has a fixed Bluetooth stack and can also establish a connection
+* **LineageOS 14.1+** with patch https://osdn.net/projects/android-x86/scm/git/system-bt/commits/0ebf465dd13963f9d3c34b3cef7f7a8dd830248d has a fixed Bluetooth stack and can also establish a connection. This is the preferred operation system choice to run AAPS with ruffy.
 * Here is a list of phones that are known to work: https://github.com/monkey-r/ruffy/wiki/Phones-known-to-work-with-ruffy
-* The patch is also included in the **official Android 8.1+**, which is available e.g. for Nexus 5x, 6p and Pixel phones. Nexus 5x has been tested to work with Android 8.1 out-of-the-box. So hopefully the pairing problem will fade away with more Android 8.1+ phones being available in the future.
-* Once you have successfully established a connection to your pump from a compatible smart phone, read this tricky explanation on how to re-use the connection parameters with a non-compatible phone: https://github.com/gregorybel/combo-pairing/ 
+* **Android 4.1 and older** use a different Bluetooth stack and therefore can connect to the pump. I have no experience how well the rest of the software stack (xdrip+, AAPS, etc.) will work on older phones before Android 4.2.
+* The patch is also included in the **official Android 8.1+**, which is available e.g. for Nexus 5x, 6p and Pixel phones. Nexus 5x has been tested to work with Android 8.1 out-of-the-box. So hopefully the pairing problem will fade away with more Android 8.1+ phones being available in the future. However, Android 8.1 seems to have introduced significant changes to the way backgroud tasks are managed (setting them to sleep and waking them up again), which causes problems to establish reliable connections to the Combo pump with the current software stack.
+* Once you have successfully established a connection to your pump from a compatible **Samsung** smart phone, read this tricky explanation on how to re-use the connection parameters with a non-compatible phone: https://github.com/gregorybel/combo-pairing/ 
 * The phone must be rooted to give apps full access to the Bluetooth stack
 
 ### Continuous Glucose Monitoring (CGM) system
 To start looping, you need a reliable source providing blood glucose levels. Here are typical options, while many more exist:
-* Freestyle Libre with a customized Sony Smartwatch 4 (SWR50) and xdrip+ on your phone
+* Freestyle Libre with a customized Sony Smartwatch 3 (SWR50) and xdrip+ on your phone
 * Freestyle Libre with Limitter (https://github.com/JoernL/LimiTTer) and xdrip+ on your phone
 * Freestyle Libre with bluereader (https://bluetoolz.de/blueorder/) and xdrip+ on your phone
 * A more "manual CGM" for a first test-run is the Glimp app on your phone which is regularly (at least every 15-30 minutes) used to scan your Freestyle Libre
@@ -24,7 +24,7 @@ To start looping, you need a reliable source providing blood glucose levels. Her
 ### Essential Apps on your smartphone
 * **Ruffy** (https://github.com/monkey-r/ruffy) to establish the connection with your pump. Be sure to use the "develop" branch when building and installing the app on your phone. I still can't believe that Sandra and her team managed to hack the encrypted Bluetooth protocol used by the Combo. Great work!
 * **AndroidAPS** (https://github.com/MilosKozak/AndroidAPS) in a version that supports the Combo. This is not yet publicly released, but is scheduled to be available soon. Use the "full Release" build option to ensure you have all the required features. This awesome app implements the looping algorithm and makes basal rate adjustments based on current glucose values, bolus injections and carbohydrates eaten.
-* **xdrip+** (https://jamorham.github.io/#xdrip-plus) to wirelessly receive blood glucose data from your CGM and provide it to AndroidAPS
+* **xdrip+** (https://jamorham.github.io/#xdrip-plus or https://github.com/NightscoutFoundation/xDrip/releases) to wirelessly receive blood glucose data from your CGM and provide it to AndroidAPS
 * **Glimp** (https://play.google.com/store/apps/details?id=it.ct.glicemia) for manual scans of your Freestyle Libre without any additional hardware
 
 ### Nightscout installation
