@@ -16,10 +16,10 @@
 
 ### Continuous Glucose Monitoring (CGM) system
 To start looping, you need a reliable source providing blood glucose levels. Here are typical options, while many more exist:
-* Freestyle Libre with a customized Sony Smartwatch 3 (SWR50) and xdrip+ on your phone
+* Freestyle Libre with a customized Sony Smartwatch 3 (SWR50) and xdrip+ on your phone. Read this great tutorial for details https://drive.google.com/file/d/0B-zDwCDqX5mKQUdvUEF6Qzl3aDQ/view 
 * Freestyle Libre with Limitter (https://github.com/JoernL/LimiTTer) and xdrip+ on your phone
 * Freestyle Libre with bluereader (https://bluetoolz.de/blueorder/) and xdrip+ on your phone
-* A more "manual CGM" for a first test-run is the Glimp app on your phone which is regularly (at least every 15-30 minutes) used to scan your Freestyle Libre
+* A more "manual CGM" for a first test-run is the Glimp app on your phone which is regularly (at least every 15-30 minutes) used to scan your Freestyle Libre. xDrip+ also supports scanning the Freestyle Libre sensor directly and even has a calibration algorithm to improve blood glucose measurement accuracy.
 
 ### Essential Apps on your smartphone
 * **Ruffy** (https://github.com/monkey-r/ruffy) to establish the connection with your pump. Be sure to use the "develop" branch when building and installing the app on your phone. I still can't believe that Sandra and her team managed to hack the encrypted Bluetooth protocol used by the Combo. Great work!
