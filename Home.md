@@ -16,7 +16,7 @@
 
 ### Continuous Glucose Monitoring (CGM) system
 To start looping, you need a reliable source providing blood glucose levels. Here are typical options, while many more exist:
-* Freestyle Libre with a customized Sony Smartwatch 3 (SWR50) and xdrip+ on your phone. Read this great tutorial for details https://drive.google.com/file/d/0B-zDwCDqX5mKQUdvUEF6Qzl3aDQ/view 
+* Freestyle Libre with a customized Sony Smartwatch 3 (SWR50) and LibreAlarm (https://github.com/pimpimmi/LibreAlarm) as well as xdrip+ on your phone. Read this great tutorial for details https://drive.google.com/file/d/0B-zDwCDqX5mKQUdvUEF6Qzl3aDQ/view 
 * Freestyle Libre with Limitter (https://github.com/JoernL/LimiTTer) and xdrip+ on your phone
 * Freestyle Libre with bluereader (https://bluetoolz.de/blueorder/) and xdrip+ on your phone
 * A more "manual CGM" for a first test-run is the Glimp app on your phone which is regularly (at least every 15-30 minutes) used to scan your Freestyle Libre. xDrip+ also supports scanning the Freestyle Libre sensor directly and even has a calibration algorithm to improve blood glucose measurement accuracy.
@@ -25,10 +25,10 @@ To start looping, you need a reliable source providing blood glucose levels. Her
 * **Ruffy** (https://github.com/monkey-r/ruffy) to establish the connection with your pump. Be sure to use the "develop" branch when building and installing the app on your phone. I still can't believe that Sandra and her team managed to hack the encrypted Bluetooth protocol used by the Combo. Great work!
 * **AndroidAPS** (https://github.com/MilosKozak/AndroidAPS) in a version that supports the Combo. This is not yet publicly released, but is scheduled to be available soon. Use the "full Release" build option to ensure you have all the required features. This awesome app implements the looping algorithm and makes basal rate adjustments based on current glucose values, bolus injections and carbohydrates eaten.
 * **xdrip+** (https://jamorham.github.io/#xdrip-plus or https://github.com/NightscoutFoundation/xDrip/releases) to wirelessly receive blood glucose data from your CGM and provide it to AndroidAPS
-* **Glimp** (https://play.google.com/store/apps/details?id=it.ct.glicemia) for manual scans of your Freestyle Libre without any additional hardware
+* **Glimp** (https://play.google.com/store/apps/details?id=it.ct.glicemia) for manual scans of your Freestyle Libre without any additional hardware. Glimp is also able to automatically scan Freestlye Libre sensors with a Sony Smartwatch 3.
 
 ### Nightscout installation
-**Nightscout** (https://github.com/nightscout/cgm-remote-monitor) is a great web application to collect all your diabetes data and make it available to other software modules or third party users (e.g. your family or doctor). As far as I know, Nightscout is not required to get your loop up and running, but is a nice tool to do long-term analysis of your data and share it with other people.
+**Nightscout** (https://github.com/nightscout/cgm-remote-monitor) is a great web application to collect all your diabetes data and make it available to other software modules or third party users (e.g. your family or doctor). Nightscout is not required to get your loop up and running, but is a nice tool to do archive all data and perfrom long-term analysis on it. You can also use it to share your daza/reports with other people.
 If you do not have your own server to host Nightscout, you can read http://www.nightscout.info/wiki/welcome for further descriptions on how to set up Nightscout on cloud services such as Microsoft Azure or Heroku.
 
 Martin from https://zehn.be has created a very nice service to set up and host a NightScout installation at http://ns.10be.de/de/index.html that requires very little technical knowledge.
