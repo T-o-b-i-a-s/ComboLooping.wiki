@@ -1,7 +1,7 @@
-- English -
+--- English ---
 #TODO
 
-- Deutsch - 
+--- Deutsch --- 
 
 # [Worauf sollte ich allgemein achten](Worauf-sollte-ich-allgemein-achten%3F)
 * Faktoren zur Sicherstellung eines reibungslosen Betriebs
