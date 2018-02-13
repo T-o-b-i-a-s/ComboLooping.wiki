@@ -9,6 +9,7 @@
 # [Hilfe bei technischen Problemen](Hilfe-bei-technischen-Problemen)
 * Warum klappt das Koppeln mit der Pumpe in der App “ruffy” nicht?
 * Pumpe nicht erreichbar. Was kann ich dagegen tun?
+* Alarme bei der Bolus-Abgabe
 * Rund um die Pumpen-Batterie
 * Zeitumstellung Sommer-/Winterzeit
 
