@@ -10,6 +10,16 @@ Den richtigen Prozentsatz kann man über die durchschnittliche Basalrate im gew�
 
 ![Temporäre Basalrate](https://github.com/T-o-b-i-a-s/ComboLooping/blob/master/resources/300_prozent_Basalrate.png?raw=true)
 
+# Alarme bei der Bolus-Abgabe
+* Stellt AndroidAPS fest, dass in derselben Minute ein identisch hoher Bolus bereits gegeben wurde, wird die **Bolusabgabe mit identischen Werten verhindert**. Daher einfach kurz warten und die Bolusabgabe **nach zwei Minuten nochmal versuchen**.
+* Hintergrund ist ein **Sicherheitsmechanismus**, der kontinuierlich die Bolushistorie der Pumpe ausliest, um das Insulin on Board (IOB) korrekt berechnen zu können, selbst wenn ein Bolus direkt über die Pumpe abgegeben wurde. Hier müssen nicht unterscheidbare Einträge verhindert werden.
+
+![Doppelbolus](https://raw.githubusercontent.com/T-o-b-i-a-s/ComboLooping/f9c56c930dc564c1649cd8e3764e077ffc02c5ef/resources/Doppelbolus.png)
+
+* Dieser Mechanismus ist auch für eine zweite Fehlerursache verantwortlich: Wenn während der Nutzung des Bolus-Rechners ein weiterer Bolus über die Pumpe abgegeben wird und sich dadurch die **Bolus-Historie verändert**, ist die Grundlage der Bolus-Berechnung falsch und der Bolus wird abgebrochen.
+
+![Abgebrochener Bolus](https://raw.githubusercontent.com/T-o-b-i-a-s/ComboLooping/f9c56c930dc564c1649cd8e3764e077ffc02c5ef/resources/History_changed.png)
+
 # Katheter wechseln
 * Im Gegensatz zum üblichen Vorgehen nutzt AndroidAAPS/Combo nicht die "Katheter füllen" Funktion der Pumpe, sondern befüllt den Katheter mit Hilfe eines normalen Bolus, der nicht in der Historie auftaucht. Das hat den Vorteil, dass dadurch keine aktuell laufende temporäre Basalrate unterbrochen wird.
 * Somit zum Wechseln des Katheters zunächst den alten Katheter entfernen und den neuen anschließen, aber noch nicht setzen.
