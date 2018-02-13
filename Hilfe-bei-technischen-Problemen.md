@@ -1,0 +1,53 @@
+# Warum klappt das Koppeln mit der Pumpe in der App “ruffy” nicht?
+Das kann mehrere Ursachen haben. Probiere folgende Schritte aus:
+1. Lege eine **frische bzw. volle Batterie** in die Pumpe ein. Siehe Abschnitt zur Batterie unten.
+Achte darauf, dass die Pumpe direkt neben dem Smartphone liegt.
+1. Lösche bereits verbundene Geräte im Bluetooth-Menü der Pumpe:  **BLUETOOTH-EINSTELLUNGEN / VERBUND. GERÄT / ENTFERNEN**, bis dort **KEIN GERÄT** erscheint.
+1. Lösche eine bereits per Bluetooth verbundene Pumpe im Handy: Unter Einstellungen / Bluetooth das gekoppelte Gerät “SpiritCombo” entfernen
+1. Starte nun ruffy auf dem Handy und gehe ins Bluetooth-Menü der Pumpe zum Menüpunkt **GERÄT HINZUFÜGEN / VER. HERSTELLEN**. Drücke mit der einen Hand auf **CONNECT!** in ruffy und bestätige mit der anderen direkt danach den Verbindungsaufbau an der Pumpe: **STARTEN**. Hier ist das **Timing wichtig**, wenn es nicht klappt ggf. nochmal mit kürzerem oder längerem Abstand zwischen beiden Aktionen probieren.
+1. Starte das Handy einmal komplett neu.
+1. Falls die Pumpe das Handy überhaupt nicht als möglichen Kommunikationspartner anzeigt, ist der Bluetooth-Stack Deines Smartphones vermutlich nicht kompatibel mit der Pumpe. Stelle sicher, dass Du wirklich ein relativ neues LineageOS ≥ 14.1 oder Android ≥ 8.1 (Oreo) nutzt. Falls möglich, probiere eventuell ein anderes Smartphone aus.
+Eine Liste der bereits erfolgreich eingesetzten Smartphones findest Du unter [AAPS Phones](https://docs.google.com/spreadsheets/d/1gZAsN6f0gv6tkgy9EBsYl0BQNhna0RDqA9QGycAqCQc/edit#gid=698881435).
+
+# Pumpe nicht erreichbar. Was kann ich dagegen tun?
+## Alarmierung zur Nicht-Erreichbarkeit der Pumpe aktivieren
+* Stelle sicher, dass in AndroidAPS unter **Einstellungen / Lokale Alarme** der **Alarm, wenn Pumpe nicht erreichbar ist** eingeschaltet ist und setze **Pumpe ist nicht erreichbar Grenze [Min]** auf **31 Minuten**. 
+
+## Erreichbarkeit der Pumpe wieder herstellen
+* Wenn AndroidAPS einen “**Pumpe ist nicht erreichbar**” Alarm meldet, hebe zunächst die Tastensperre auf und **drücke irgendeine Taste auf der Pumpe** (z.B. "Nach unten" Knopf). Sobald dann das Display der Pumpe wieder leer ist, drücke **AKTUALISIEREN** auf dem Combo Tab in AndroidAPS. Meistens klappt dann die Kommunikation wieder.
+* Wenn das nichts hilft, starte Dein Smartphone neu. Nach dem Neustart wird AndroidAPS und ruffy wieder aktiviert und eine neue Verbindung mit der Pumpe aufgebaut.
+* Die Tests mit unterschiedlichen Smartphones lassen vermuten, dass bestimmte Smartphones öfter den “Pumpe nicht erreichbar” Fehler auslösen als andere. Unter [AAPS Phones](https://docs.google.com/spreadsheets/d/1gZAsN6f0gv6tkgy9EBsYl0BQNhna0RDqA9QGycAqCQc/edit#gid=698881435) sind erfolgreich getestete Smartphones aufgeführt. 
+
+## Ursachen und Folgen häufiger Kommunikationsfehler 
+* Bei Telefonen mit **wenig Speicher** (oder **aggressiven Energiespareinstellungen**) wird AndroidAPS häufig beendet. Du erkennst das daran, dass die Bolus- und Rechner-Schaltflächen auf dem Startbildschirm beim Öffnen von AAPS nicht angezeigt werden, weil sich das System gearde initialisiert. Dies kann beim Start falsche "Pumpe-nicht-erreichbar-Alarme" auslösen. Im Feld "Letzte Verbindung" der Combo-Registerkarte kannst Du überprüfen, wann AndroidAPS zuletzt mit der Pumpe kommuniziert hat.
+
+![Pumpe nicht erreichbar](https://github.com/T-o-b-i-a-s/ComboLooping/blob/master/resources/Pumpe_nicht_errecihbar.png?raw=true)
+
+![Pumpe nicht erreichbar](https://github.com/T-o-b-i-a-s/ComboLooping/blob/master/resources/Pumpe_nicht_errecihbar_ComboTab.png?raw=true)
+
+* Außerdem kann durch diesen Fehler die **Batterie der Pumpe schneller entleert werden**, da das Basalprofil beim Neustart der App von der Pumpe ausgelesen wird. 
+* Zudem erhöht es die Wahrscheinlichkeit, den Fehler hervorzurufen, der dazu führt, dass die Pumpe alle eingehenden Verbindungen zurückweist, bis eine Taste an der Pumpe gedrückt wird.
+
+# Rund um die Pumpen-Batterie
+## Batterie wechseln
+* Nach einem “**Batterie fast leer**” Alarm sollte möglichst schnell die **Batterie gewechselt** werden, um immer genügend Energie für eine zuverlässige Bluetooth-Kommunikation mit dem Smartphone zu haben.
+* Dazu zunächst prüfen, ob gerade eine Kommunikation zwischen Smartphone und Pumpe stattfindet: Dies ist der Fall, wenn das Bluetooth-Zeichen auf dem Display der Pumpe erscheint. Dann kurz warten, bis das Display wieder leer ist.
+
+![Bluetooth aktiv](https://github.com/T-o-b-i-a-s/ComboLooping/blob/master/resources/Compo.png?raw=true)
+
+* Findet keine Kommunikation statt, kann die Tastensperre an der Pumpe aufgehoben, die Pumpe in den Stop-Modus versetzt, eine eventuell abgebrochene temporäre Basalrate bestätigt und die Batterie gewechselt werden.
+* Anschließend die Pumpe wieder in den Run-Modus stellen und in AndroidAPS im Combo-Tab auf **AKTUALISIEREN** drücken. Damit bemerkt AndroidAPS die eventuell abgebrochene Basalrate und kann sich wieder synchronisieren. Mit dem Eintreffen des nächsten Blutzucker-Werts stellt sie dann eine ggf. erforderliche temporäre Basalrate wieder ein.
+
+## Batterietyp und Ursachen kurzer Batterielebensdauer
+* Da die intensive Bluetooth-Kommunikation viel Energie verbraucht, nutze nur hochwertige Batterien wie die “power one” aus dem “großen” Accu-Chek Service Pack, Energizer Ultimate, Duracell oder aufladbare Eneloop-Batterien.
+
+![Energizer](https://github.com/T-o-b-i-a-s/ComboLooping/blob/master/resources/energizer-l91aa---image.jpg?raw=true)
+![OnePower](https://github.com/T-o-b-i-a-s/ComboLooping/blob/master/resources/PowerOne.png?raw=true)
+
+* Es gibt einige Varianten der verschraubbaren Batteriekappe der Combo Pumpe, die den Stromkreislauf teilweise kurzschließen und sich damit die Batteriern sehr schell entleeren. Die Kappen ohne dieses Problem kann man an den goldenen Metall-Kontakten erkennen. 
+* Wenn die Uhrzeit einen kurzen Batteriewechsel nicht “überlebt”, ist vermutlich der Kondensator defekt, der während einer kurzen Stromunterbrechung die Uhrzeit weiterlaufen lässt. In diesem Fall hilft nur ein Austausch der Pumpe durch Roche, was während der Garantiezeit kein Problem ist.
+
+# Zeitumstellung Sommer-/Winterzeit
+* Aktuell unterstützt der Combo-Treiber noch keine automatische Anpassung der Uhrzeit der Pumpe.
+* Während der Nacht einer Sommer-/Winterzeit-Umstellung wird die Uhrzeit des Smartphones aktualisiert, die Uhrzeit der Pumpe bleibt jedoch unverändert. Dadurch kommt es zur Umstellungszeit nachts um 3 Uhr zu einem Alarm wegen abweichenden Uhrzeiten zwischen den Systemen.
+* Möchtest Du in der Nacht nicht geweckt werden, kann der Loop Am Abend vor der Zeitumstellung durch langes Drücken auf "**Closed Loop**" pausiert werden und am nächsten Morgen wieder aktiviert und die Zeiten angeglichen werden.
