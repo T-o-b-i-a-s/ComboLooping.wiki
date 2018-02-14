@@ -52,5 +52,5 @@ Gelegentlich kann AndroidAPS eine TBR CANCELED-Warnung nicht automatisch abbrech
 
 # Zeitumstellung Sommer-/Winterzeit
 * Aktuell unterstützt der Combo-Treiber noch keine automatische Anpassung der Uhrzeit der Pumpe.
-* Während der Nacht einer Sommer-/Winterzeit-Umstellung wird die Uhrzeit des Smartphones aktualisiert, die Uhrzeit der Pumpe bleibt jedoch unverändert. Dadurch kommt es zur Umstellungszeit nachts um 3 Uhr zu einem Alarm wegen abweichenden Uhrzeiten zwischen den Systemen.
-* Möchtest Du in der Nacht nicht geweckt werden, kann der Loop Am Abend vor der Zeitumstellung durch langes Drücken auf "**Closed Loop**" pausiert werden und am nächsten Morgen wieder aktiviert und die Zeiten angeglichen werden.
+* Ohne Anpassungen wird Wwhrend der Nacht einer Sommer-/Winterzeit-Umstellung die Uhrzeit des Smartphones aktualisiert, die Uhrzeit der Pumpe bleibt jedoch unverändert. Dadurch kommt es zur Umstellungszeit nachts um 3 Uhr zu einem Alarm wegen abweichenden Uhrzeiten zwischen den Systemen.
+* Möchtest Du in der Nacht nicht geweckt werden, deaktiviere am Abend vor der Zeitumstellung die automatische Sommer-/Winterzeit-Umstellung auf dem Handy und gleiche am nächsten Morgen die Zeiten manuell an.
