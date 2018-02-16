@@ -49,6 +49,7 @@ Gelegentlich kann AndroidAPS eine TBR CANCELED-Warnung nicht automatisch abbrech
 
 * Es gibt einige Varianten der verschraubbaren Batteriekappe der Combo Pumpe, die den Stromkreislauf teilweise kurzschließen und sich damit die Batteriern sehr schell entleeren. Die Kappen ohne dieses Problem kann man an den goldenen Metall-Kontakten erkennen. 
 * Wenn die Uhrzeit einen kurzen Batteriewechsel nicht “überlebt”, ist vermutlich der Kondensator defekt, der während einer kurzen Stromunterbrechung die Uhrzeit weiterlaufen lässt. In diesem Fall hilft nur ein Austausch der Pumpe durch Roche, was während der Garantiezeit kein Problem ist.
+* Auf manchen Smartphones wird die AndroidAPS App häufig geschlossen, um Erergie oder RAM zu sparen. Dann wird AndroidAPS bei jedem Aufuf neu initialisiert, baut eine BluetoothVerbindung zur Pumpe auf und liest die aktuelle Basalrate und die Bolus-Historie ein. Das verbraucht sehr viel Batterie und sorgt für eine kurze Batterie-Lebensdauer. Um diesem Fehler auf die Sur zu kommen, aktiviere unter **Einstellungen** die Option **Logge App-Start in NS**. Dann wird im angeschlossenen Nightscout jeder Neustart von AndroidAPS angezeigt.
 
 # Zeitumstellung Sommer-/Winterzeit
 * Aktuell unterstützt der Combo-Treiber noch keine automatische Anpassung der Uhrzeit der Pumpe.
