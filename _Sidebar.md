@@ -1,5 +1,18 @@
 --- English ---
-#TODO
+## [How to ensure smooth operations](How-to-ensure-smooth-operations)
+## [Technical issues](Technical-issues)
+* Why does pairing with the pump dows not work with the app "ruffy"?
+* Pump not reachable. What to do?
+* Cancellation of temporary basal rate fails
+* Pump battery considerations
+* Summer / winter time changeover
+## [Dealing with typical diabetes treatment situations](Dealing-with-typical-diabetes-treatment-situations)
+* Extended bolus, multiwave bolus
+* Alarms at the bolus delivery
+* Changing the cannula
+* Changing the insulin cartridge
+* Put down the pump
+
 
 --- Deutsch --- 
 
