@@ -19,20 +19,20 @@ The OpenAPS algorithm does not support a parallel extended bolus or multiwave bo
 ![Canceled bolus](https://raw.githubusercontent.com/T-o-b-i-a-s/ComboLooping/f9c56c930dc564c1649cd8e3764e077ffc02c5ef/resources/History_changed.png)
 
 
-# Change catheter
-* As opposed to the usual procedure, AndroidAAPS / Combo does not use the "fill catheter" function of the pump, but fills the catheter with the help of a normal bolus, which does not appear in the bolus history. This has the advantage that it does not interrupt any currently running temporary basal rate.
-* Thus, to change the catheter, first remove the old catheter and connect the new one, but do not set it yet.
-* On the **Actions tab** in the AndoidAPS, use the **Prefill / Fill** button to set the amount of insulin needed to fill and start the filling process. If the amount is not enough, repeat the filling if necessary.
-* Then set the new catheter. 
+# Changing the cannula
+* As opposed to the usual procedure, AndroidAAPS / Combo does not use the "fill cannula" function of the pump, but fills the cannula using a normal bolus, which does not appear in the bolus history. This has the advantage that it does not interrupt any currently running temporary basal rate.
+* Thus, to change the cannula, first remove the old cannula and connect the new one, but do not set it yet.
+* On the **Actions tab** in the AndoidAPS, use the **Prefill / Fill** button to set the amount of insulin needed to fill and start the filling process. If the amount is not enough, repeat filling if necessary.
+* Then set the new cannula. 
 
-# Change ampoule
-* The change of ampoule can not be done via AndroidAAPS, but must be carried out as before directly via the pump.
+# Changing the insulin cartridge
+* The change of cartridge can not be done via AndroidAAPS, but must be carried out as before directly via the pump.
 * Long press on Closed Loop on the Home screen of AndroidAAPS and select **Pausing Loop for 1h**
-* Now disconnect the pump, deactivate the key lock, set the pump to stop and change the ampoule .
-* Exchange the ampoule as before and reset the catheter if necessary.
+* Now disconnect the pump, deactivate the key lock, set the pump to stop and change the cartridge.
+* Exchange the cartridge as you used to do and set a new cannula if necessary.
 * Then press continue the loop by long pressing on **Suspended**. 
 
 # Put down the pump
 * By long pressing on **Closed Loop** on the home screen of AndroidAAPS, disconnect pump for the desired duration.
 * Now the pump can be put away, the basal rate is set to 0%.
-* After re-applying the pump, long-press **suspend** and select **continue**. 
+* After re-applying the pump, long-press **suspended** and select **continue**. 
