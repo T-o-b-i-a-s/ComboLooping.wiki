@@ -16,7 +16,7 @@ There are serveral possible reasons. Try the following steps:
 * If that does not help, reboot your smartphone. After the restart, AndroidAPS and ruffy will be reactivated and a new connection will be established with the pump.
 * The tests with different smartphones have shown that certain smartphones trigger the "pump unreachable" error more often than others. [AAPS Phones](https://docs.google.com/spreadsheets/d/1gZAsN6f0gv6tkgy9EBsYl0BQNhna0RDqA9QGycAqCQc/edit#gid=698881435) lists successfully tested smartphones. 
 
-# Root causes and consequences of frequent communication errors
+## Root causes and consequences of frequent communication errors
 * On phones with **low memory** (or **aggressive power-saving** settings), AndroidAPS is often shut down. You can tell by the fact that the Bolus and Calculator buttons on the Home screen are not shown when opening AAPS because the system is initializing. This can trigger "pump unreachable alarms" at startup. In the **Last Connection** field of the Combo tab, you can check when AndroidAPS last communicated with the pump. 
 
 ![Pump unreachable](https://github.com/T-o-b-i-a-s/ComboLooping/blob/master/resources/Pumpe_nicht_errecihbar.png?raw=true)
@@ -29,7 +29,7 @@ There are serveral possible reasons. Try the following steps:
 # Cancellation of temporary basal rate fails
 * Occasionally, AndroidAPS can not automatically cancel a **TBR CANCELED** alert. Then you have to either press **UPDATE** in the AndroidAPS **Combo tab** or the alarm on the pump will be confirmed.
 
-# Pump battery 
+# Pump battery considerations
 ## Changing the battery
 * After a **battery almost empty** alarm, the battery should be changed as soon as possible to always have enough energy for a reliable Bluetooth communication with the smartphone.
 * To do this, first check whether there is communication currently going on between the smartphone and the pump: this is the case when the Bluetooth symbol appears on the display of the pump. Then wait a moment until the display is empty again. 
@@ -49,7 +49,7 @@ There are serveral possible reasons. Try the following steps:
 * If the pump clock does not "survive" a short battery change, it is likely that the capacitor is broken which keeps the clock running during a brief power outage. In this case, only replacement of the pump by Roche will help, which is not a problem during the warranty period.
 * On some smartphones, the AndroidAPS app is often closed to save energy or free RAM. Then AndroidAPS is reinitialized at each startup. It then establishes a Bluetooth connection to the pump, and re-reads the current basal rate and bolus history. This consumes a lot of battery and leads to a short battery life. To investigate if you are  error on the Sur, under Settings , enable **Log app start in NS**. Then the connected Nightscout will show every restart of AndroidAPS. 
 
-# Switching summer / winter time
+# Summer / winter time changeover
 * Currently the combo driver does not support automatic adjustment of the pump's time.
 * During the night of a summertime / wintertime change, the time of the smartphone is updated, but the time of the pump remains unchanged. This leads to an alarm due to deviating times between the systems at 3 am.
 * If you do not want to be awakened at night, **deactivate the automatic summer / winter time changeover on the mobile phone** in the evening before the time changeover and adjust the times manually the next morning. 
