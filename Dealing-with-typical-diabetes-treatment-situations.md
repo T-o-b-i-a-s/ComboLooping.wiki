@@ -1,6 +1,6 @@
 # Extended bolus, multiwave bolus
 The OpenAPS algorithm does not support a parallel extended bolus or multiwave bolus. But a similar treatment can be achieved by the following alternatives:
-* Before eating, on the **Actions tab** in AndroidAPS set as a temporary **Eat Soon** goal with target glucose 80 for several hours. The duration should be based on the duration, which the corresponding extended bolus would also have. Then enter the full carbs of the meal, but do not directly apply the values ​​suggested by the bolus calculator. If a multiwave-like bolus is to be delivered, input the carbohydrate share as a bolus. Depending on the meal, the algorithm now has to deliver a very high temporary basal rate to counteract the increase in blood sugar. Here, the safety limitation of the basal rate (Max IE / h, Maximum basal IOB) should be very carefully experimented with and, if necessary, temporarily changed. 
+* Before eating, on the **Actions tab** in AndroidAPS set as a temporary **Eating Soon** goal with target glucose 80 for several hours. The duration should be based on the duration, which the corresponding extended bolus would also have. Then enter the full carbs of the meal, but do not directly apply the values ​​suggested by the bolus calculator. If a multiwave-like bolus is to be delivered, input the carbohydrate share as a bolus. Depending on the meal, the algorithm now has to deliver a very high temporary basal rate to counteract the increase in blood sugar. Here, the safety limitation of the basal rate (Max IE / h, Maximum basal IOB) should be very carefully experimented with and, if necessary, temporarily changed. 
 
 ![Temporary goal](https://github.com/T-o-b-i-a-s/ComboLooping/blob/master/resources/Temporaeres_ziel.png?raw=true)
 
@@ -8,7 +8,7 @@ The OpenAPS algorithm does not support a parallel extended bolus or multiwave bo
 
 ![Temporäre Basalrate](https://github.com/T-o-b-i-a-s/ComboLooping/blob/master/resources/300_prozent_Basalrate.png?raw=true)
 
-# Alarms at the bolus delivery
+# Alarms at bolus delivery
 * If AndroidAPS detects that an identical bolus has already been given at the same minute, bolus delivery will be prevented with identical values. So just wait a moment and try to deliver the bolus again after two minutes.
 * Background is a safety mechanism that continuously reads the pump's bolus history to correctly calculate insulin on board (IOB), even when a bolus is delivered directly from the pump. Here indistinguishable entries must be prevented. 
 
@@ -20,19 +20,19 @@ The OpenAPS algorithm does not support a parallel extended bolus or multiwave bo
 
 
 # Changing the cannula
-* As opposed to the usual procedure, AndroidAAPS / Combo does not use the "fill cannula" function of the pump, but fills the cannula using a normal bolus, which does not appear in the bolus history. This has the advantage that it does not interrupt any currently running temporary basal rate.
-* Thus, to change the cannula, first remove the old cannula and connect the new one, but do not set it yet.
-* On the **Actions tab** in the AndoidAPS, use the **Prefill / Fill** button to set the amount of insulin needed to fill and start the filling process. If the amount is not enough, repeat filling if necessary.
-* Then set the new cannula. 
+* As opposed to the usual procedure, AndroidAAPS / Combo does not use the "prime infusion set" function of the pump, but fills the infusion set and cannula using a normal bolus, which does not appear in the bolus history. This has the advantage that it does not interrupt a currently running temporary basal rate.
+* Thus, to change the cannula, first remove the old cannula and connect the new one, but do not insert it yet.
+* On the **Actions tab** in the AndoidAPS, use the **PRIME/FILL** button to set the amount of insulin needed to fill the infusion set and start the priming. If the amount is not enough, repeat filling.
+* Then insert the new cannula. 
 
 # Changing the insulin cartridge
 * The change of cartridge can not be done via AndroidAAPS, but must be carried out as before directly via the pump.
-* Long press on Closed Loop on the Home screen of AndroidAAPS and select **Pausing Loop for 1h**
+* Long press on Closed Loop on the Home screen of AndroidAAPS and select **Suspend Loop for 1h**
 * Now disconnect the pump, deactivate the key lock, set the pump to stop and change the cartridge.
 * Exchange the cartridge as you used to do and set a new cannula if necessary.
 * Then press continue the loop by long pressing on **Suspended**. 
 
-# Put down the pump
+# Take off the pump
 * By long pressing on **Closed Loop** on the home screen of AndroidAAPS, disconnect pump for the desired duration.
-* Now the pump can be put away, the basal rate is set to 0%.
-* After re-applying the pump, long-press **suspended** and select **continue**. 
+* Now the pump can be removed, the basal rate is set to 0%.
+* After re-applying the pump, long-press **suspended** and select **Continue**. 
