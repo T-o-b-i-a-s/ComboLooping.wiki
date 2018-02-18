@@ -49,7 +49,7 @@ There are serveral possible reasons. Try the following steps:
 * If the pump clock does not "survive" a short battery change, it is likely that the capacitor is broken which keeps the clock running during a brief power outage. In this case, only replacement of the pump by Roche will help, which is not a problem during the warranty period.
 * On some smartphones, the AndroidAPS app is often closed to save energy or free RAM. Then AndroidAPS is reinitialized at each startup. It then establishes a Bluetooth connection to the pump, and re-reads the current basal rate and bolus history. This consumes a lot of battery and leads to a short battery life. To investigate if you are  error on the Sur, under Settings , enable **Log app start in NS**. Then the connected Nightscout will show every restart of AndroidAPS. 
 
-# Summer / winter time changeover
+# Daylight saving time changes
 * Currently the combo driver does not support automatic adjustment of the pump's time.
-* During the night of a summertime / wintertime change, the time of the smartphone is updated, but the time of the pump remains unchanged. This leads to an alarm due to deviating times between the systems at 3 am.
-* If you do not want to be awakened at night, **deactivate the automatic summer / winter time changeover on the mobile phone** in the evening before the time changeover and adjust the times manually the next morning. 
+* During the night of a daylight saving time change, the time of the smartphone is updated, but the time of the pump remains unchanged. This leads to an alarm due to deviating times between the systems at 3 am.
+* If you do not want to be awakened at night, **deactivate the automatic daylight saving time changeover on the mobile phone** in the evening before the time changeover and adjust the times manually the next morning. 
