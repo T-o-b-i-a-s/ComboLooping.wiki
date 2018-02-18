@@ -5,7 +5,7 @@
 * Pump not reachable. What to do?
 * Cancellation of temporary basal rate fails
 * Pump battery considerations
-* Summer / winter time changeover
+* Daylight saving time changes
 ## [Dealing with typical diabetes treatment situations](Dealing-with-typical-diabetes-treatment-situations)
 * Extended bolus, multiwave bolus
 * Alarms at the bolus delivery
