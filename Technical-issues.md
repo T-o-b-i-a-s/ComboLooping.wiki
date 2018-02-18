@@ -1,4 +1,4 @@
-# Why does pairing with the pump dows not work with the app "ruffy"?
+# Why does pairing with the pump does not work with the app "ruffy"?
 There are serveral possible reasons. Try the following steps:
 * Insert a **fresh or full battery** into the pump. Look at the battery section below for details. Make sure that the pump is directly next to the smartphone.
 * Delete already connected devices in the Bluetooth menu of the pump: **BLUETOOTH SETTINGS / CONNECTION / REMOVE** until **NO DEVICE** is shown.
