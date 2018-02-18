@@ -1,7 +1,7 @@
 --- English ---
 ## [How to ensure smooth operations](How-to-ensure-smooth-operations)
 ## [Technical issues](Technical-issues)
-* Why does pairing with the pump dows not work with the app "ruffy"?
+* Why does pairing with the pump does not work with the app "ruffy"?
 * Pump not reachable. What to do?
 * Cancellation of temporary basal rate fails
 * Pump battery considerations
