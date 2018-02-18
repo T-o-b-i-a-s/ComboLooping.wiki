@@ -31,7 +31,7 @@ There are serveral possible reasons. Try the following steps:
 
 # Pump battery considerations
 ## Changing the battery
-* After a **battery almost empty** alarm, the battery should be changed as soon as possible to always have enough energy for a reliable Bluetooth communication with the smartphone.
+* After a **low battery** alarm, the battery should be changed as soon as possible to always have enough energy for a reliable Bluetooth communication with the smartphone.
 * To do this, first check whether there is communication currently going on between the smartphone and the pump: this is the case when the Bluetooth symbol appears on the display of the pump. Then wait a moment until the display is empty again. 
 
 ![Bluetooth enabled](https://github.com/T-o-b-i-a-s/ComboLooping/blob/master/resources/Compo.png?raw=true)
